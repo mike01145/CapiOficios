@@ -17,7 +17,7 @@ public class GroupHead : ItemSlot
             case PortafilterState.Tamped: return true;
             case PortafilterState.Empty: why = "El portafiltro está vacío."; break;
             case PortafilterState.Ground: why = "Falta compactar el café con el tamper."; break;
-            default: why = "Ese café ya se usó. Descartalo en el tacho."; break;
+            default: why = "Ese café ya se usó. Descartalo usando la rejilla."; break;
         }
         return false;
     }

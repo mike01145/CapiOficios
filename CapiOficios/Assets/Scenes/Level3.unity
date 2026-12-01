@@ -24531,7 +24531,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Bienvendio al nivel 3
+  m_text: Bienvenido al nivel 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4f0e8d08f9934954fb60d6140b2f6768, type: 2}
   m_sharedMaterial: {fileID: -7880659024423522935, guid: 4f0e8d08f9934954fb60d6140b2f6768, type: 2}
@@ -41862,7 +41862,7 @@ VideoPlayer:
   m_TargetAudioSources:
   - {fileID: 0}
   m_DirectAudioVolumes:
-  - 0.5
+  - 0.7
   m_Url: file://D:/Fuentes/Unity - Games/CapiOficios/CapiOficios/Assets/StreamingAssets/introLevel3.mp4
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
@@ -75004,7 +75004,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundCue
   _clip: {fileID: 8300000, guid: 758e0e868aab3f4449ec7eb5f36ab8cc, type: 3}
-  _volume: 0.5
+  _volume: 1
   _delay: 0
 --- !u!114 &1641271614
 MonoBehaviour:
@@ -75019,7 +75019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundCue
   _clip: {fileID: 8300000, guid: 7ed7b24f4a836eb4bad6b73f7fb659ea, type: 3}
-  _volume: 0.5
+  _volume: 1
   _delay: 0
 --- !u!1 &1641424261
 GameObject:

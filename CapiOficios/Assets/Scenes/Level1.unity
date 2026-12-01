@@ -4045,8 +4045,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<color=#16A34A>!Muy bien! </color>\nYa vimos los materiales que vas a
-    utilizar,\n <b>continuemos con un juego de adivinar\nel uso de cada material
+  m_text: "<color=#16A34A>\xA1Muy bien! </color>\nYa vimos los materiales que vas
+    a utilizar,\n <b>continuemos con un juego de adivinar\nel uso de cada material
     que vimos  \no tambi\xE9n pod\xE9s repasar todo otra vez </b>"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5c19f9659f0eb434e8496dd2c60c0958, type: 2}
@@ -23224,7 +23224,7 @@ MonoBehaviour:
   m_text: "\xA1Felicitaciones!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4f0e8d08f9934954fb60d6140b2f6768, type: 2}
-  m_sharedMaterial: {fileID: 4721252482448956871, guid: 57f3ad9479d4b3643a6f2984b30f2c9e, type: 2}
+  m_sharedMaterial: {fileID: -7880659024423522935, guid: 4f0e8d08f9934954fb60d6140b2f6768, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

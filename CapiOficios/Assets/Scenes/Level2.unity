@@ -46798,7 +46798,7 @@ VideoPlayer:
   m_TargetAudioSources:
   - {fileID: 0}
   m_DirectAudioVolumes:
-  - 0.5
+  - 0.65
   m_Url: file://D:/Fuentes/Unity - Games/CapiOficios/CapiOficios/Assets/StreamingAssets/intro.mp4
   m_EnabledAudioTracks: 01
   m_DirectAudioMutes: 00
@@ -78538,7 +78538,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundCue
   _clip: {fileID: 8300000, guid: 758e0e868aab3f4449ec7eb5f36ab8cc, type: 3}
-  _volume: 0.5
+  _volume: 1
   _delay: 0
 --- !u!114 &1641271614
 MonoBehaviour:
@@ -78553,7 +78553,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundCue
   _clip: {fileID: 8300000, guid: 7ed7b24f4a836eb4bad6b73f7fb659ea, type: 3}
-  _volume: 0.5
+  _volume: 1
   _delay: 0
 --- !u!1 &1641424261
 GameObject:
@@ -92569,8 +92569,9 @@ MonoBehaviour:
   _helpButton: {fileID: 806594793}
   _helpText: {fileID: 107782958}
   _helpSeconds: 5
-  _stepDoneSound: {fileID: 0}
-  _stepSoundVolume: 0.8
+  _stepDoneSound: {fileID: 8300000, guid: 758e0e868aab3f4449ec7eb5f36ab8cc, type: 3}
+  _stepDoneCoffeSound: {fileID: 8300000, guid: b716e121da7ccb7469b39007406486bf, type: 3}
+  _stepSoundVolume: 1
   _onFinished:
     m_PersistentCalls:
       m_Calls:

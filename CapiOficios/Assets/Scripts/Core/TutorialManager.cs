@@ -89,6 +89,7 @@ public class TutorialManager : MonoBehaviour
     [SerializeField] private float _helpSeconds = 4f;
     [Header("Sonidos")]
     [SerializeField] private AudioClip _stepDoneSound;      // al completar un paso
+    [SerializeField] private AudioClip _stepDoneCoffeSound;      // al completar un paso
     [SerializeField, Range(0f, 1f)] private float _stepSoundVolume = 0.8f;
     [Header("Eventos")]
     [SerializeField] private UnityEvent _onFinished;
@@ -197,6 +198,7 @@ public class TutorialManager : MonoBehaviour
                 if (steps[i].completion == StepCompletion.GameStep && steps[i].gameStep == e.Step)
                 {
                     GoToStep(i + 1);
+                    AudioManager.PlaySfx(_stepDoneCoffeSound, _stepSoundVolume);
                     return;
                 }
         }
