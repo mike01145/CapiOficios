@@ -19,15 +19,6 @@ CapiOficios es un simulador 3D educativo pensado para personas con síndrome de 
 | Link de pantallas Figma | https://www.figma.com/design/pybPY3mlOxPXcpipSXwWgB/Wireframe-Juego-Innova.lab?node-id=80-15&t=lVkQwTsWHQZRCMLV-1 | 
 | Documento de presentación | https://drive.google.com/file/d/1E8lqSUDiAkqYVmw9Fx772tflpszvZp4c/view?usp=drive_link |
 
-# CapiOficios
-
-**Juego 3D interactivo para la exploración y práctica de oficios**
-
-CapiOficios es un simulador 3D educativo pensado para personas con síndrome de Down. Permite acercarse a distintos oficios (por ahora **barismo** y **carpintería**) de forma práctica, visual y lúdica: explorar, practicar, equivocarse y volver a intentar, sin los riesgos ni el gasto de materiales de una práctica real.
-
-**Programa:** Innova Lab – Agencia de Habilidades para el Futuro (Gobierno de la Ciudad de Buenos Aires)
-**Eje:** Inclusión Digital / Educación
-
 ---
 
 ## 1. Problemática
