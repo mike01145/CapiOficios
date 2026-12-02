@@ -125,7 +125,7 @@ Definidos a partir de la investigación de usuarios (user research):
 
 - **Panel de ajustes y accesibilidad:** volumen, brillo, tamaño y estilo de tipografía.
 - **Realidad virtual:** una experiencia más realista y accesible para personas con dificultades motrices.
-
+- **Más oficios:** plomería, peluquería, jardinería, electricidad, mecánica, corte y confección, panadería, pastelería, cocina, albañilería, pintura de obra, soldadura, vivero y huerta.
 ---
 
 ## 7. Resumen del producto
