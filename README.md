@@ -18,6 +18,7 @@ CapiOficios es un simulador 3D educativo pensado para personas con síndrome de 
 | Prototipo en Figma | https://www.figma.com/proto/pybPY3mlOxPXcpipSXwWgB/Wireframe-Juego-Innova.lab?node-id=80-15&t=lVkQwTsWHQZRCMLV-1 |
 | Link de pantallas Figma | https://www.figma.com/design/pybPY3mlOxPXcpipSXwWgB/Wireframe-Juego-Innova.lab?node-id=80-15&t=lVkQwTsWHQZRCMLV-1 | 
 | Documento de presentación | https://drive.google.com/file/d/1E8lqSUDiAkqYVmw9Fx772tflpszvZp4c/view?usp=drive_link |
+| Diagrama de flujo | https://drive.google.com/file/d/1PL792KR3Pa_yuvwjUvE0qmBkriekVCup/view?usp=drive_link |
 
 ---
 
