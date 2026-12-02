@@ -30,18 +30,6 @@ CapiOficios es un simulador 3D educativo pensado para personas con síndrome de 
 
 ---
 
-## Links del proyecto
-
-| Recurso | Link |
-|---------|------|
-| Demo online | [completar] |
-| Video demo | [completar] |
-| Prototipo en Figma | [completar] |
-| Casos de prueba (testing) | [`/docs/testing`](./docs/testing) |
-| Documento de presentación | [`/docs`](./docs) |
-
----
-
 ## 1. Problemática
 
 Aprender un oficio requiere reconocer herramientas y materiales, seguir procedimientos y tomar decisiones. Para las personas con síndrome de Down, estas experiencias pueden tener desafíos adicionales cuando las propuestas no contemplan accesibilidad, ritmos de aprendizaje distintos, repetición y acompañamiento progresivo.
@@ -135,7 +123,6 @@ Definidos a partir de la investigación de usuarios (user research):
 ## 6. Escalabilidad (a futuro)
 
 - **Panel de ajustes y accesibilidad:** volumen, brillo, tamaño y estilo de tipografía.
-- **Guardado y recuperación del progreso:** retomar desde el último punto alcanzado (especialmente en el Nivel 2). No está incluido en el MVP porque no contempla persistencia de datos en backend.
 - **Más oficios:** plomería, peluquería, jardinería, electricidad, mecánica, corte y confección.
 - **Realidad virtual:** una experiencia más realista y accesible para personas con dificultades motrices.
 
